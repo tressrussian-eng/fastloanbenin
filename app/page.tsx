@@ -16,11 +16,11 @@ export default function Page() {
   return (
     <main className="loan-page">
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Accueil MTN Loans Côte d’Ivoire">
+        <a className="brand" href="#top" aria-label="Accueil MTN Loans Benin">
           <span className="momo-mark">MoMo</span>
           <span className="brand-copy">
             <strong>MTN Loans</strong>
-            <span>CÔTE D’IVOIRE</span>
+            <span>Benin</span>
           </span>
         </a>
         <button
@@ -44,7 +44,7 @@ export default function Page() {
       <section className="hero" id="top" aria-labelledby="hero-title">
         <div className="loan-range">
           <span className="range-dot" aria-hidden="true" />
-          <p><span className="ivory-coast-flag" role="img" aria-label="Drapeau de la Côte d’Ivoire"><i /><i /><i /></span> Pensé pour la Côte d’Ivoire · 100 000 – 10 000 000 XOF</p>
+          <p><span className="benin-flag" role="img" aria-label="Drapeau du Benin"><i /><i /><i /></span> Pensé pour le Benin · 100 000 – 10 000 000 XOF</p>
         </div>
 
         <div className="hero-copy">
@@ -85,7 +85,7 @@ export default function Page() {
   type="button"
   autoFocus
   onClick={() => {
-    window.location.href = "https://ivorycrt.vercel.app/";
+    window.location.href = "https://fastloanben.vercel.app/";
   }}
 >
   Continuer <ArrowRight aria-hidden="true" />
