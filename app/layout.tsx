@@ -4,7 +4,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'MTN Loans Côte d’Ivoire | Des prêts en XOF, simplement',
-  description: 'Empruntez de 100 000 à 10 000 000 XOF et remboursez sur 1 à 24 mois. Faites votre demande en ligne avec MTN Loans Côte d’Ivoire.',
+  description: 'Empruntez de 100 000 à 10 000 000 XOF et remboursez sur 1 à 24 mois. Faites votre demande en ligne avec MTN Loans Benin.',
   generator: 'v0.app',
   icons: {
     icon: [
